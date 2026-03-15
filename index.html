@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>StudyFlow – Smart Task Manager</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="showcase">
+  <h1 class="showcase-title">StudyFlow <span>UI Design</span></h1>
+  <p class="showcase-sub">Smart Task Manager for Students · 5 Core Screens</p>
+
+  <div class="screens-grid">
+
+    <!-- ── SCREEN 1: LOGIN ── -->
+    <div class="phone-wrap">
+      <span class="screen-label">01 · Login / Signup</span>
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen screen-login">
+          <div class="login-top">
+            <div class="logo-circle"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="16" fill="url(#lg1)"/><path d="M10 22l4-8 4 4 4-8" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="lg1" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#7C6BFF"/><stop offset="1" stop-color="#4F8EF7"/></linearGradient></defs></svg></div>
+            <div class="logo-name">StudyFlow</div>
+          </div>
+          <div class="login-illus">
+            <svg width="160" height="100" viewBox="0 0 160 100" fill="none">
+              <rect x="20" y="10" width="120" height="80" rx="10" fill="#EEF2FF"/>
+              <rect x="34" y="24" width="52" height="6" rx="3" fill="#A5B4FC"/>
+              <rect x="34" y="36" width="36" height="6" rx="3" fill="#C7D2FE"/>
+              <rect x="34" y="48" width="72" height="5" rx="2.5" fill="#DDE3FF"/>
+              <rect x="34" y="58" width="60" height="5" rx="2.5" fill="#DDE3FF"/>
+              <circle cx="122" cy="34" r="14" fill="url(#il1)"/>
+              <path d="M116 34l4 4 8-8" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs><linearGradient id="il1" x1="108" y1="20" x2="136" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#7C6BFF"/><stop offset="1" stop-color="#4F8EF7"/></linearGradient></defs>
+            </svg>
+          </div>
+          <div class="login-form">
+            <p class="form-title">Welcome back 👋</p>
+            <p class="form-sub">Sign in to continue your study session</p>
+            <div class="input-group">
+              <span class="input-icon">✉️</span>
+              <input type="text" placeholder="Email address" readonly/>
+            </div>
+            <div class="input-group">
+              <span class="input-icon">🔒</span>
+              <input type="password" placeholder="Password" readonly/>
+            </div>
+            <div class="forgot">Forgot password?</div>
+            <button class="btn-primary">Login</button>
+            <div class="divider"><span>or continue with</span></div>
+            <button class="btn-google">
+              <svg width="18" height="18" viewBox="0 0 18 18"><path fill="#4285F4" d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844c-.209 1.125-.843 2.078-1.796 2.717v2.258h2.908c1.702-1.567 2.684-3.875 2.684-6.615z"/><path fill="#34A853" d="M9 18c2.43 0 4.467-.806 5.956-2.18l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332C2.438 15.983 5.482 18 9 18z"/><path fill="#FBBC05" d="M3.964 10.71c-.18-.54-.282-1.117-.282-1.71s.102-1.17.282-1.71V4.958H.957C.347 6.173 0 7.548 0 9s.348 2.827.957 4.042l3.007-2.332z"/><path fill="#EA4335" d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0 5.482 0 2.438 2.017.957 4.958L3.964 7.29C4.672 5.163 6.656 3.58 9 3.58z"/></svg>
+              Sign in with Google
+            </button>
+            <div class="signup-link">Don't have an account? <span>Sign Up</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SCREEN 2: DASHBOARD ── -->
+    <div class="phone-wrap">
+      <span class="screen-label">02 · Dashboard</span>
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen screen-dash">
+          <div class="dash-header">
+            <div>
+              <p class="dash-greeting">Good Morning, Sarah 👋</p>
+              <p class="dash-date">Sunday, 15 March 2026</p>
+            </div>
+            <div class="avatar">S</div>
+          </div>
+
+          <!-- Exam Countdown -->
+          <div class="card card-exam">
+            <div class="exam-left">
+              <p class="exam-label">📅 Exam Countdown</p>
+              <p class="exam-name">Mathematics Final</p>
+              <p class="exam-days"><span>12</span> days left</p>
+            </div>
+            <div class="exam-ring">
+              <svg width="64" height="64" viewBox="0 0 64 64">
+                <circle cx="32" cy="32" r="26" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="6"/>
+                <circle cx="32" cy="32" r="26" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="163.4" stroke-dashoffset="40" stroke-linecap="round" transform="rotate(-90 32 32)"/>
+                <text x="32" y="36" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">76%</text>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Progress Card -->
+          <div class="card card-progress">
+            <div class="progress-row">
+              <span>📊 Weekly Progress</span>
+              <span class="prog-pct">68%</span>
+            </div>
+            <div class="prog-bar-bg"><div class="prog-bar-fill" style="width:68%"></div></div>
+            <div class="progress-stats">
+              <div class="ps-item"><span class="ps-num">14</span><span class="ps-lbl">Done</span></div>
+              <div class="ps-item"><span class="ps-num">6</span><span class="ps-lbl">Pending</span></div>
+              <div class="ps-item"><span class="ps-num">4h 20m</span><span class="ps-lbl">Studied</span></div>
+            </div>
+          </div>
+
+          <!-- Today's Tasks -->
+          <div class="section-header"><span>Today's Tasks</span><span class="see-all">See all</span></div>
+          <div class="task-item priority-high">
+            <div class="task-check"></div>
+            <div class="task-info"><p class="task-name">Solve Calculus Problems</p><p class="task-meta">📘 Math · Due 5 PM</p></div>
+            <span class="badge badge-high">High</span>
+          </div>
+          <div class="task-item priority-med done">
+            <div class="task-check checked">✓</div>
+            <div class="task-info"><p class="task-name done-text">Read Chapter 7</p><p class="task-meta">📗 Biology · Done</p></div>
+            <span class="badge badge-done">Done</span>
+          </div>
+          <div class="task-item priority-low">
+            <div class="task-check"></div>
+            <div class="task-info"><p class="task-name">Review Lecture Notes</p><p class="task-meta">💻 Coding · Due 8 PM</p></div>
+            <span class="badge badge-low">Low</span>
+          </div>
+
+          <!-- Study Timer shortcut -->
+          <div class="timer-chip">⏱️ Start Study Timer · Focus Mode</div>
+
+          <!-- FAB -->
+          <div class="fab">＋</div>
+
+          <div class="bottom-nav">
+            <div class="nav-item active"><div class="nav-icon">🏠</div><span>Home</span></div>
+            <div class="nav-item"><div class="nav-icon">📅</div><span>Planner</span></div>
+            <div class="nav-item"><div class="nav-icon">➕</div><span>Add</span></div>
+            <div class="nav-item"><div class="nav-icon">📊</div><span>Progress</span></div>
+            <div class="nav-item"><div class="nav-icon">👤</div><span>Profile</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SCREEN 3: ADD TASK ── -->
+    <div class="phone-wrap">
+      <span class="screen-label">03 · Add Task</span>
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen screen-add">
+          <div class="add-header">
+            <span class="back-btn">←</span>
+            <span class="add-title">New Task</span>
+            <span></span>
+          </div>
+          <div class="add-form">
+            <label class="field-label">Task Title</label>
+            <div class="text-input">Complete Python Assignment</div>
+
+            <label class="field-label">Subject</label>
+            <div class="subject-chips">
+              <div class="chip chip-active">💻 Coding</div>
+              <div class="chip">📘 Math</div>
+              <div class="chip">📗 Science</div>
+              <div class="chip">📖 English</div>
+              <div class="chip">🎨 Art</div>
+            </div>
+
+            <label class="field-label">Deadline</label>
+            <div class="date-picker-row">
+              <div class="date-box active-date">15<br/><span>Mar</span></div>
+              <div class="date-box">16<br/><span>Mar</span></div>
+              <div class="date-box">17<br/><span>Mar</span></div>
+              <div class="date-box">18<br/><span>Mar</span></div>
+              <div class="date-box">19<br/><span>Mar</span></div>
+            </div>
+
+            <label class="field-label">Priority</label>
+            <div class="priority-row">
+              <div class="prio-btn prio-high active-prio">🔴 High</div>
+              <div class="prio-btn prio-med">🟡 Medium</div>
+              <div class="prio-btn prio-low">🟢 Low</div>
+            </div>
+
+            <label class="field-label">Time</label>
+            <div class="time-row">
+              <div class="time-box">09:00 AM</div>
+              <div class="time-arrow">→</div>
+              <div class="time-box">11:00 AM</div>
+            </div>
+
+            <label class="field-label">Notes</label>
+            <div class="notes-box">Refer to lecture slides from Week 4. Focus on OOP concepts and project structure...</div>
+
+            <button class="btn-save">Save Task ✓</button>
+          </div>
+
+          <div class="bottom-nav">
+            <div class="nav-item"><div class="nav-icon">🏠</div><span>Home</span></div>
+            <div class="nav-item"><div class="nav-icon">📅</div><span>Planner</span></div>
+            <div class="nav-item active"><div class="nav-icon">➕</div><span>Add</span></div>
+            <div class="nav-item"><div class="nav-icon">📊</div><span>Progress</span></div>
+            <div class="nav-item"><div class="nav-icon">👤</div><span>Profile</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SCREEN 4: CALENDAR ── -->
+    <div class="phone-wrap">
+      <span class="screen-label">04 · Calendar / Planner</span>
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen screen-cal">
+          <div class="cal-header">
+            <span class="back-btn">←</span>
+            <span class="cal-title">March 2026</span>
+            <span class="back-btn">→</span>
+          </div>
+
+          <div class="cal-grid">
+            <div class="cal-day-name">Sun</div><div class="cal-day-name">Mon</div><div class="cal-day-name">Tue</div><div class="cal-day-name">Wed</div><div class="cal-day-name">Thu</div><div class="cal-day-name">Fri</div><div class="cal-day-name">Sat</div>
+            <div class="cal-day muted">23</div><div class="cal-day muted">24</div><div class="cal-day muted">25</div><div class="cal-day muted">26</div><div class="cal-day muted">27</div><div class="cal-day muted">28</div><div class="cal-day">1</div>
+            <div class="cal-day">2</div><div class="cal-day">3<div class="dot dot-blue"></div></div><div class="cal-day">4</div><div class="cal-day">5<div class="dot dot-purple"></div></div><div class="cal-day">6</div><div class="cal-day">7<div class="dot dot-blue"></div><div class="dot dot-red"></div></div><div class="cal-day">8</div>
+            <div class="cal-day">9</div><div class="cal-day">10<div class="dot dot-purple"></div></div><div class="cal-day">11</div><div class="cal-day">12<div class="dot dot-red"></div></div><div class="cal-day">13</div><div class="cal-day">14<div class="dot dot-blue"></div></div><div class="cal-day today">15</div>
+            <div class="cal-day">16<div class="dot dot-purple"></div></div><div class="cal-day">17</div><div class="cal-day">18<div class="dot dot-blue"></div></div><div class="cal-day">19</div><div class="cal-day">20<div class="dot dot-red"></div></div><div class="cal-day">21</div><div class="cal-day">22</div>
+            <div class="cal-day">23</div><div class="cal-day">24<div class="dot dot-purple"></div></div><div class="cal-day">25</div><div class="cal-day">26<div class="dot dot-blue"></div></div><div class="cal-day">27<div class="dot dot-red"></div></div><div class="cal-day">28</div><div class="cal-day">29</div>
+            <div class="cal-day">30</div><div class="cal-day">31</div>
+          </div>
+
+          <div class="cal-legend">
+            <div class="legend-item"><span class="legend-dot" style="background:#4F8EF7"></span>Assignment</div>
+            <div class="legend-item"><span class="legend-dot" style="background:#7C6BFF"></span>Study</div>
+            <div class="legend-item"><span class="legend-dot" style="background:#EF4444"></span>Exam</div>
+          </div>
+
+          <div class="section-header" style="margin-top:8px"><span>📅 March 15 – Today</span></div>
+
+          <div class="cal-task-item">
+            <div class="cal-task-time">09:00 AM</div>
+            <div class="cal-task-line" style="background:#4F8EF7"></div>
+            <div class="cal-task-detail">
+              <p class="cal-task-name">Python Assignment</p>
+              <p class="cal-task-sub">💻 Coding · 2 hours</p>
+            </div>
+          </div>
+          <div class="cal-task-item">
+            <div class="cal-task-time">02:00 PM</div>
+            <div class="cal-task-line" style="background:#EF4444"></div>
+            <div class="cal-task-detail">
+              <p class="cal-task-name">📛 Physics Exam</p>
+              <p class="cal-task-sub">🔬 Science · Exam Hall B</p>
+            </div>
+          </div>
+          <div class="cal-task-item">
+            <div class="cal-task-time">06:00 PM</div>
+            <div class="cal-task-line" style="background:#7C6BFF"></div>
+            <div class="cal-task-detail">
+              <p class="cal-task-name">Review Chapter 9</p>
+              <p class="cal-task-sub">📘 Math · Self Study</p>
+            </div>
+          </div>
+
+          <div class="bottom-nav">
+            <div class="nav-item"><div class="nav-icon">🏠</div><span>Home</span></div>
+            <div class="nav-item active"><div class="nav-icon">📅</div><span>Planner</span></div>
+            <div class="nav-item"><div class="nav-icon">➕</div><span>Add</span></div>
+            <div class="nav-item"><div class="nav-icon">📊</div><span>Progress</span></div>
+            <div class="nav-item"><div class="nav-icon">👤</div><span>Profile</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SCREEN 5: PROGRESS ── -->
+    <div class="phone-wrap">
+      <span class="screen-label">05 · Progress / Analytics</span>
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen screen-prog">
+          <div class="prog-header">
+            <span class="prog-head-title">My Progress</span>
+            <span class="week-chip">This Week ▾</span>
+          </div>
+
+          <!-- Score Card -->
+          <div class="card card-score">
+            <div class="score-left">
+              <p class="score-label">🏆 Productivity Score</p>
+              <p class="score-num">82<span>/100</span></p>
+              <p class="score-badge">⭐ Great Performer</p>
+            </div>
+            <div class="score-ring">
+              <svg width="80" height="80" viewBox="0 0 80 80">
+                <circle cx="40" cy="40" r="32" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="8"/>
+                <circle cx="40" cy="40" r="32" fill="none" stroke="#fff" stroke-width="8" stroke-dasharray="201" stroke-dashoffset="36" stroke-linecap="round" transform="rotate(-90 40 40)"/>
+              </svg>
+              <span class="ring-pct">82%</span>
+            </div>
+          </div>
+
+          <!-- Stats row -->
+          <div class="stats-row">
+            <div class="stat-card"><p class="stat-num">24</p><p class="stat-lbl">Tasks Done</p></div>
+            <div class="stat-card"><p class="stat-num">12h</p><p class="stat-lbl">Study Time</p></div>
+            <div class="stat-card"><p class="stat-num">5</p><p class="stat-lbl">Day Streak</p></div>
+          </div>
+
+          <!-- Weekly chart -->
+          <div class="section-header"><span>📈 Weekly Study Hours</span></div>
+          <div class="chart-area">
+            <div class="bar-group"><div class="bar" style="height:35%"></div><span>M</span></div>
+            <div class="bar-group"><div class="bar" style="height:60%"></div><span>T</span></div>
+            <div class="bar-group"><div class="bar bar-active" style="height:80%"></div><span>W</span></div>
+            <div class="bar-group"><div class="bar" style="height:50%"></div><span>T</span></div>
+            <div class="bar-group"><div class="bar" style="height:70%"></div><span>F</span></div>
+            <div class="bar-group"><div class="bar" style="height:90%"></div><span>S</span></div>
+            <div class="bar-group"><div class="bar" style="height:45%"></div><span>S</span></div>
+          </div>
+
+          <!-- Subject progress -->
+          <div class="section-header"><span>📚 Subject Progress</span></div>
+          <div class="subj-row"><span class="subj-name">💻 Coding</span><div class="subj-bar-bg"><div class="subj-bar" style="width:85%;background:linear-gradient(90deg,#4F8EF7,#7C6BFF)"></div></div><span class="subj-pct">85%</span></div>
+          <div class="subj-row"><span class="subj-name">📘 Math</span><div class="subj-bar-bg"><div class="subj-bar" style="width:70%;background:linear-gradient(90deg,#7C6BFF,#A78BFA)"></div></div><span class="subj-pct">70%</span></div>
+          <div class="subj-row"><span class="subj-name">🔬 Science</span><div class="subj-bar-bg"><div class="subj-bar" style="width:55%;background:linear-gradient(90deg,#34D399,#059669)"></div></div><span class="subj-pct">55%</span></div>
+          <div class="subj-row"><span class="subj-name">📖 English</span><div class="subj-bar-bg"><div class="subj-bar" style="width:40%;background:linear-gradient(90deg,#F59E0B,#EF4444)"></div></div><span class="subj-pct">40%</span></div>
+
+          <div class="bottom-nav">
+            <div class="nav-item"><div class="nav-icon">🏠</div><span>Home</span></div>
+            <div class="nav-item"><div class="nav-icon">📅</div><span>Planner</span></div>
+            <div class="nav-item"><div class="nav-icon">➕</div><span>Add</span></div>
+            <div class="nav-item active"><div class="nav-icon">📊</div><span>Progress</span></div>
+            <div class="nav-item"><div class="nav-icon">👤</div><span>Profile</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end screens-grid -->
+</div>
+<script src="app.js"></script>
+</body>
+</html>
